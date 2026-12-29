@@ -1,0 +1,6 @@
+{
+  "name": "nexusarcadehub101",
+  "description": "A clean unblocked games hub with custom HTML/link uploads, live multi-room chat, built-in DuckDuckGo web proxy, custom themes, tab cloaking, and automatic panic keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
